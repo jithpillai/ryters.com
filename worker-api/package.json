@@ -1,0 +1,19 @@
+{
+  "name": "ryters-api",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "deploy": "wrangler deploy src/index.ts --name ryters-api",
+    "dev": "wrangler dev src/index.ts --local"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.592.0",
+    "@aws-sdk/s3-request-presigner": "^3.592.0",
+    "hono": "^4.4.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240529.0",
+    "wrangler": "^3.57.0",
+    "typescript": "^5.4.5"
+  }
+}

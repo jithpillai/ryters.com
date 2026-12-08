@@ -1,0 +1,21 @@
+name = "ryters-api"
+main = "src/index.ts"
+compatibility_date = "2024-05-01"
+
+# Bind the D1 Database
+[[d1_databases]]
+binding = "DB"
+database_name = "ryters-db"
+database_id = "<YOUR_D1_DATABASE_ID_HERE>" # <-- Add your D1 DB ID
+
+# Bind the R2 Bucket
+[[r2_buckets]]
+binding = "R2_THUMBNAILS"
+bucket_name = "ryters-thumbnails"
+preview_bucket_name = "ryters-thumbnails"
+
+# Bind the KV Namespace for Caching
+[[kv_namespaces]]
+binding = "KV_CACHE"
+id = "<YOUR_KV_NAMESPACE_ID_HERE>" # <-- Add your KV ID
+preview_id = "<YOUR_KV_PREVIEW_ID_HERE>" # <-- Add your KV Preview ID
